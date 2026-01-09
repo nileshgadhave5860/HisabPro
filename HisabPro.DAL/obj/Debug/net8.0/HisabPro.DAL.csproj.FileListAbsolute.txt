@@ -1,0 +1,17 @@
+D:\AdvanceProject\HisabPro\HisabPro.DAL\bin\Debug\net8.0\HisabPro.DAL.deps.json
+D:\AdvanceProject\HisabPro\HisabPro.DAL\bin\Debug\net8.0\HisabPro.DAL.dll
+D:\AdvanceProject\HisabPro\HisabPro.DAL\bin\Debug\net8.0\HisabPro.DAL.pdb
+D:\AdvanceProject\HisabPro\HisabPro.DAL\bin\Debug\net8.0\HisabPro.DTO.dll
+D:\AdvanceProject\HisabPro\HisabPro.DAL\bin\Debug\net8.0\HisabPro.DTO.pdb
+D:\AdvanceProject\HisabPro\HisabPro.DAL\obj\Debug\net8.0\HisabPro.DAL.csproj.AssemblyReference.cache
+D:\AdvanceProject\HisabPro\HisabPro.DAL\obj\Debug\net8.0\HisabPro.DAL.GeneratedMSBuildEditorConfig.editorconfig
+D:\AdvanceProject\HisabPro\HisabPro.DAL\obj\Debug\net8.0\HisabPro.DAL.AssemblyInfoInputs.cache
+D:\AdvanceProject\HisabPro\HisabPro.DAL\obj\Debug\net8.0\HisabPro.DAL.AssemblyInfo.cs
+D:\AdvanceProject\HisabPro\HisabPro.DAL\obj\Debug\net8.0\HisabPro.DAL.csproj.CoreCompileInputs.cache
+D:\AdvanceProject\HisabPro\HisabPro.DAL\obj\Debug\net8.0\HisabPro.58C02595.Up2Date
+D:\AdvanceProject\HisabPro\HisabPro.DAL\obj\Debug\net8.0\HisabPro.DAL.dll
+D:\AdvanceProject\HisabPro\HisabPro.DAL\obj\Debug\net8.0\refint\HisabPro.DAL.dll
+D:\AdvanceProject\HisabPro\HisabPro.DAL\obj\Debug\net8.0\HisabPro.DAL.pdb
+D:\AdvanceProject\HisabPro\HisabPro.DAL\obj\Debug\net8.0\ref\HisabPro.DAL.dll
+D:\AdvanceProject\HisabPro\HisabPro.DAL\bin\Debug\net8.0\HisabPro.DAL.runtimeconfig.json
+D:\AdvanceProject\HisabPro\HisabPro.DAL\obj\Debug\net8.0\HisabPro.DAL.genruntimeconfig.cache

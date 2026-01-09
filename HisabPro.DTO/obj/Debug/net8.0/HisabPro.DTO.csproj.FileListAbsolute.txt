@@ -1,0 +1,11 @@
+D:\AdvanceProject\HisabPro\HisabPro.DTO\bin\Debug\net8.0\HisabPro.DTO.deps.json
+D:\AdvanceProject\HisabPro\HisabPro.DTO\bin\Debug\net8.0\HisabPro.DTO.dll
+D:\AdvanceProject\HisabPro\HisabPro.DTO\bin\Debug\net8.0\HisabPro.DTO.pdb
+D:\AdvanceProject\HisabPro\HisabPro.DTO\obj\Debug\net8.0\HisabPro.DTO.GeneratedMSBuildEditorConfig.editorconfig
+D:\AdvanceProject\HisabPro\HisabPro.DTO\obj\Debug\net8.0\HisabPro.DTO.AssemblyInfoInputs.cache
+D:\AdvanceProject\HisabPro\HisabPro.DTO\obj\Debug\net8.0\HisabPro.DTO.AssemblyInfo.cs
+D:\AdvanceProject\HisabPro\HisabPro.DTO\obj\Debug\net8.0\HisabPro.DTO.csproj.CoreCompileInputs.cache
+D:\AdvanceProject\HisabPro\HisabPro.DTO\obj\Debug\net8.0\HisabPro.DTO.dll
+D:\AdvanceProject\HisabPro\HisabPro.DTO\obj\Debug\net8.0\refint\HisabPro.DTO.dll
+D:\AdvanceProject\HisabPro\HisabPro.DTO\obj\Debug\net8.0\HisabPro.DTO.pdb
+D:\AdvanceProject\HisabPro\HisabPro.DTO\obj\Debug\net8.0\ref\HisabPro.DTO.dll

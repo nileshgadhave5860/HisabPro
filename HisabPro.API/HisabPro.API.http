@@ -1,0 +1,6 @@
+@HisabPro.API_HostAddress = http://localhost:5065
+
+GET {{HisabPro.API_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

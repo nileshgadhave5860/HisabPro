@@ -1,0 +1,17 @@
+D:\AdvanceProject\HisabPro\HisabPro.BAL\bin\Debug\net8.0\HisabPro.BAL.deps.json
+D:\AdvanceProject\HisabPro\HisabPro.BAL\bin\Debug\net8.0\HisabPro.BAL.dll
+D:\AdvanceProject\HisabPro\HisabPro.BAL\bin\Debug\net8.0\HisabPro.BAL.pdb
+D:\AdvanceProject\HisabPro\HisabPro.BAL\bin\Debug\net8.0\HisabPro.DAL.dll
+D:\AdvanceProject\HisabPro\HisabPro.BAL\bin\Debug\net8.0\HisabPro.DTO.dll
+D:\AdvanceProject\HisabPro\HisabPro.BAL\bin\Debug\net8.0\HisabPro.DAL.pdb
+D:\AdvanceProject\HisabPro\HisabPro.BAL\bin\Debug\net8.0\HisabPro.DTO.pdb
+D:\AdvanceProject\HisabPro\HisabPro.BAL\obj\Debug\net8.0\HisabPro.BAL.csproj.AssemblyReference.cache
+D:\AdvanceProject\HisabPro\HisabPro.BAL\obj\Debug\net8.0\HisabPro.BAL.GeneratedMSBuildEditorConfig.editorconfig
+D:\AdvanceProject\HisabPro\HisabPro.BAL\obj\Debug\net8.0\HisabPro.BAL.AssemblyInfoInputs.cache
+D:\AdvanceProject\HisabPro\HisabPro.BAL\obj\Debug\net8.0\HisabPro.BAL.AssemblyInfo.cs
+D:\AdvanceProject\HisabPro\HisabPro.BAL\obj\Debug\net8.0\HisabPro.BAL.csproj.CoreCompileInputs.cache
+D:\AdvanceProject\HisabPro\HisabPro.BAL\obj\Debug\net8.0\HisabPro.572A2595.Up2Date
+D:\AdvanceProject\HisabPro\HisabPro.BAL\obj\Debug\net8.0\HisabPro.BAL.dll
+D:\AdvanceProject\HisabPro\HisabPro.BAL\obj\Debug\net8.0\refint\HisabPro.BAL.dll
+D:\AdvanceProject\HisabPro\HisabPro.BAL\obj\Debug\net8.0\HisabPro.BAL.pdb
+D:\AdvanceProject\HisabPro\HisabPro.BAL\obj\Debug\net8.0\ref\HisabPro.BAL.dll
