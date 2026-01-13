@@ -2,6 +2,8 @@ namespace HisabPro.DTO.Models;
 
 public class ClientRegistrationDto
 {
+    public int StateId { get; set; }=14;
+    public int CountryId { get; set; }=1;
     // Client Information
     public string ClientName { get; set; } = string.Empty;
     public string? ContactPerson { get; set; }
@@ -9,8 +11,7 @@ public class ClientRegistrationDto
     public string? Email { get; set; }
     public string? Address { get; set; }
     public string? City { get; set; }
-    public string State { get; set; } = "Maharashtra";
-    public string Country { get; set; } = "India";
+   
     public string? Gstin { get; set; }
     public string? Pan { get; set; }
 

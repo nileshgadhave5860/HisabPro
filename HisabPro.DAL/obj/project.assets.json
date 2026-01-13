@@ -2284,11 +2284,11 @@
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "d:\\AdvanceProject\\HisabPro\\HisabPro.DAL\\HisabPro.DAL.csproj",
+      "projectUniqueName": "D:\\AdvanceProject\\HisabPro\\HisabPro.DAL\\HisabPro.DAL.csproj",
       "projectName": "HisabPro.DAL",
-      "projectPath": "d:\\AdvanceProject\\HisabPro\\HisabPro.DAL\\HisabPro.DAL.csproj",
+      "projectPath": "D:\\AdvanceProject\\HisabPro\\HisabPro.DAL\\HisabPro.DAL.csproj",
       "packagesPath": "C:\\Users\\nilsi\\.nuget\\packages\\",
-      "outputPath": "d:\\AdvanceProject\\HisabPro\\HisabPro.DAL\\obj\\",
+      "outputPath": "D:\\AdvanceProject\\HisabPro\\HisabPro.DAL\\obj\\",
       "projectStyle": "PackageReference",
       "fallbackFolders": [
         "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
@@ -2310,8 +2310,8 @@
         "net8.0": {
           "targetAlias": "net8.0",
           "projectReferences": {
-            "d:\\AdvanceProject\\HisabPro\\HisabPro.DTO\\HisabPro.DTO.csproj": {
-              "projectPath": "d:\\AdvanceProject\\HisabPro\\HisabPro.DTO\\HisabPro.DTO.csproj"
+            "D:\\AdvanceProject\\HisabPro\\HisabPro.DTO\\HisabPro.DTO.csproj": {
+              "projectPath": "D:\\AdvanceProject\\HisabPro\\HisabPro.DTO\\HisabPro.DTO.csproj"
             }
           }
         }

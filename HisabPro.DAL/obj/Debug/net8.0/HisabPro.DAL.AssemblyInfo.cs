@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("HisabPro.DAL")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+3fc74da4e4d370e805f1a8d42398fa46e034ce44")]
 [assembly: System.Reflection.AssemblyProductAttribute("HisabPro.DAL")]
 [assembly: System.Reflection.AssemblyTitleAttribute("HisabPro.DAL")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

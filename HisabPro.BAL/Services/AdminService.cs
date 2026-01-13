@@ -131,8 +131,8 @@ public class  AdminService:IAdminService
             Email = requestDto.Email,
             Address = requestDto.Address,
             City = requestDto.City,
-            State = requestDto.State,
-            Country = requestDto.Country,
+            StateId = requestDto.StateId,
+            CountryId = requestDto.CountryId,
             Gstin = requestDto.Gstin,
             Pan = requestDto.Pan,
             IsActive = true
@@ -152,8 +152,8 @@ public class  AdminService:IAdminService
             Email = requestDto.Email,
             Address = requestDto.Address,
             City = requestDto.City,
-            State = requestDto.State,
-            Country = requestDto.Country,
+            StateId = requestDto.StateId,
+            CountryId = requestDto.CountryId,
             Gstin = requestDto.Gstin,
             Pan = requestDto.Pan,
             IsActive = true

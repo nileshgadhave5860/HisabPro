@@ -45,3 +45,4 @@ D:\AdvanceProject\HisabPro\HisabPro.API\bin\Debug\net8.0\Microsoft.EntityFramewo
 D:\AdvanceProject\HisabPro\HisabPro.API\bin\Debug\net8.0\Npgsql.dll
 D:\AdvanceProject\HisabPro\HisabPro.API\bin\Debug\net8.0\Npgsql.EntityFrameworkCore.PostgreSQL.dll
 d:\AdvanceProject\HisabPro\HisabPro.API\bin\Debug\net8.0\BCrypt.Net-Next.dll
+d:\AdvanceProject\HisabPro\HisabPro.API\obj\Debug\net8.0\HisabPro.API.sourcelink.json

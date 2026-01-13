@@ -49,9 +49,24 @@ builder.Services.AddSwaggerGen();
 builder.Services.AddDbContext<HisabProDbContext>(options =>
     options.UseNpgsql(builder.Configuration.GetConnectionString("HisabProDb")));
 
+
+
+
 // Register Services and Repositories
+builder.Services.AddScoped<HisabPro.BAL.Services.ILocationService, HisabPro.BAL.Services.LocationService>();
+
 builder.Services.AddScoped<IAdminRepository, AdminRepository>();
 builder.Services.AddScoped<IAdminService, AdminService>();
+builder.Services.AddScoped<IModuleRepositories, ModuleRepositories>();
+builder.Services.AddScoped<IModuleService, ModuleService>();
+builder.Services.AddScoped<ISectionRepositories, SectionRepositories>();
+builder.Services.AddScoped<ISectionService, SectionService>();
+
+// Register Party services and repository
+builder.Services.AddScoped<IPartyRepository, PartyRepository>();
+builder.Services.AddScoped<IPartyService, PartyService>();
+builder.Services.AddScoped<IMenuRepository, MenuRepository>();
+builder.Services.AddScoped<IMenuService, MenuService>();
 
 var app = builder.Build();
 

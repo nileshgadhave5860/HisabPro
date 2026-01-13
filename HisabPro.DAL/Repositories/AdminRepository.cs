@@ -7,6 +7,7 @@ using Microsoft.EntityFrameworkCore;
 
 namespace HisabPro.DAL.Repositories;
 public interface IAdminRepository
+   
 {
     Task<ResponseDto> CreateModuleAsync(Module Item);
     Task<List<Module>> GetAllModulesAsync();
@@ -22,6 +23,8 @@ public interface IAdminRepository
     Task<ResponseDto> CreateYearAsync(YearMaster Item);
     Task<YearMaster?> GetLastActiveYearByClientIdAsync(int clientId);
     Task<bool> CheckUserExistsAsync(string userName);
+     Task<List<CountryDto>> GetAllCountriesAsync();
+    Task<List<StateDto>> GetStatesByCountryIdAsync(int countryId);
 }
 public class AdminRepository:IAdminRepository
 {
@@ -192,6 +195,32 @@ public class AdminRepository:IAdminRepository
     {
         return await _context.Users.AnyAsync(u => u.UserName == userName);
     }
+    public async Task<List<CountryDto>> GetAllCountriesAsync()
+    {
+        return await _context.Countries
+            .OrderBy(c => c.CountryName)
+            .Select(c => new CountryDto
+            {
+                CountryId = c.CountryId,
+                CountryName = c.CountryName,        
+            })
+            .ToListAsync();
+    }       
+
+    public async Task<List<StateDto>> GetStatesByCountryIdAsync(int countryId)
+    {
+        return await _context.States
+            .Where(s => s.CountryId == countryId)
+            .OrderBy(s => s.StateName)
+            .Select(s => new StateDto
+            {
+                StateId = s.StateId,
+                StateName = s.StateName,
+               
+             })
+            .ToListAsync();
+    }   
+    
     
 }
 

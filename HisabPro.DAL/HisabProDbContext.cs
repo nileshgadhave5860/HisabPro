@@ -17,9 +17,19 @@ public class HisabProDbContext : DbContext
     public DbSet<Section> Sections { get; set; }
     public DbSet<Menu> Menus { get; set; }
     public DbSet<YearMaster> YearMasters { get; set; }
+     public DbSet<Country> Countries { get; set; }
+    public DbSet<State> States { get; set; }
+    public DbSet<Party> Parties { get; set; }
 
+    // acc
+    public DbSet<AccEntities.Account> Accounts { get; set; }
+    public DbSet<AccEntities.AccountType> AccountTypes { get; set; }
+    public DbSet<AccEntities.Ledger> Ledgers { get; set; }
+
+    public DbSet<PartyType> PartyTypes { get; set; }
     protected override void OnModelCreating(ModelBuilder modelBuilder)
     {
+        
         base.OnModelCreating(modelBuilder);
     }
 }

@@ -33,8 +33,11 @@ import {
 } from '@mui/icons-material';
 import { useNavigate } from 'react-router-dom';
 import { adminService } from '../services';
+import locationService from '../services/locationService';
 
 const Signup = () => {
+    const [countries, setCountries] = useState([]);
+    const [states, setStates] = useState([]);
   const navigate = useNavigate();
   const [activeStep, setActiveStep] = useState(0);
   const [showPassword, setShowPassword] = useState(false);
@@ -72,11 +75,37 @@ const Signup = () => {
   const steps = ['Client Details', 'User Details', 'Menu Access', 'Year & Settings'];
 
   useEffect(() => {
+    const fetchCountries = async () => {
+      try {
+        const data = await locationService.getAllCountries();
+        setCountries(data);
+      } catch (err) {
+        console.error('Failed to fetch countries:', err);
+      }
+    };
+    fetchCountries();
+  }, []);
+
+  useEffect(() => {
+    if (formData.country) {
+      const selectedCountry = countries.find(c => c.countryName === formData.country);
+      if (selectedCountry) {
+        locationService.getStatesByCountryId(selectedCountry.countryId)
+          .then(data => setStates(data))
+          .catch(err => setStates([]));
+      } else {
+        setStates([]);
+      }
+    } else {
+      setStates([]);
+    }
+  }, [formData.country, countries]);
+
+  useEffect(() => {
     const fetchModules = async () => {
       try {
         const data = await adminService.getAllModules();
         setModules(data);
-        
         // Auto-select all menu IDs by default
         const allMenuIds = [];
         data.forEach(module => {
@@ -86,7 +115,6 @@ const Signup = () => {
             });
           });
         });
-        
         setFormData(prev => ({
           ...prev,
           menuIds: allMenuIds
@@ -103,6 +131,7 @@ const Signup = () => {
     setFormData((prev) => ({
       ...prev,
       [name]: value,
+      ...(name === 'country' ? { state: '' } : {})
     }));
     if (error) setError('');
   };
@@ -314,9 +343,9 @@ const Signup = () => {
             <Grid item xs={12} sm={4}>
               <TextField
                 fullWidth
-                label="State"
-                name="state"
-                value={formData.state}
+                label="City"
+                name="city"
+                value={formData.city}
                 onChange={handleChange}
                 disabled={loading}
                 size="small"
@@ -324,14 +353,35 @@ const Signup = () => {
             </Grid>
             <Grid item xs={12} sm={4}>
               <TextField
+                select
                 fullWidth
                 label="Country"
                 name="country"
                 value={formData.country}
                 onChange={handleChange}
-                disabled={loading}
+                disabled={loading || countries.length === 0}
                 size="small"
-              />
+              >
+                {countries.map(country => (
+                  <option key={country.countryId} value={country.countryName}>{country.countryName}</option>
+                ))}
+              </TextField>
+            </Grid>
+            <Grid item xs={12} sm={4}>
+              <TextField
+                select
+                fullWidth
+                label="State"
+                name="state"
+                value={formData.state}
+                onChange={handleChange}
+                disabled={loading || states.length === 0}
+                size="small"
+              >
+                {states.map(state => (
+                  <option key={state.stateId} value={state.stateName}>{state.stateName}</option>
+                ))}
+              </TextField>
             </Grid>
             <Grid item xs={12} sm={6}>
               <TextField

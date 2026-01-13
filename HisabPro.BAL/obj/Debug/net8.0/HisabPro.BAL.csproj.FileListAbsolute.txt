@@ -15,3 +15,4 @@ D:\AdvanceProject\HisabPro\HisabPro.BAL\obj\Debug\net8.0\HisabPro.BAL.dll
 D:\AdvanceProject\HisabPro\HisabPro.BAL\obj\Debug\net8.0\refint\HisabPro.BAL.dll
 D:\AdvanceProject\HisabPro\HisabPro.BAL\obj\Debug\net8.0\HisabPro.BAL.pdb
 D:\AdvanceProject\HisabPro\HisabPro.BAL\obj\Debug\net8.0\ref\HisabPro.BAL.dll
+d:\AdvanceProject\HisabPro\HisabPro.BAL\obj\Debug\net8.0\HisabPro.BAL.sourcelink.json

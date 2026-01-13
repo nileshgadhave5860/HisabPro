@@ -9,3 +9,4 @@ D:\AdvanceProject\HisabPro\HisabPro.DTO\obj\Debug\net8.0\HisabPro.DTO.dll
 D:\AdvanceProject\HisabPro\HisabPro.DTO\obj\Debug\net8.0\refint\HisabPro.DTO.dll
 D:\AdvanceProject\HisabPro\HisabPro.DTO\obj\Debug\net8.0\HisabPro.DTO.pdb
 D:\AdvanceProject\HisabPro\HisabPro.DTO\obj\Debug\net8.0\ref\HisabPro.DTO.dll
+d:\AdvanceProject\HisabPro\HisabPro.DTO\obj\Debug\net8.0\HisabPro.DTO.sourcelink.json

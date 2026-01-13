@@ -30,3 +30,15 @@ public class CreateMenuRequestDto
     public int DisplayOrder { get; set; } = 0;
 
 }
+
+public class CountryDto
+{
+    public int CountryId { get; set; }
+    public string CountryName { get; set; } = string.Empty;
+}
+public class StateDto
+{
+    public int StateId { get; set; }
+    public string StateName { get; set; } = string.Empty;
+    
+}

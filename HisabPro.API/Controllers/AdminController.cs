@@ -15,7 +15,7 @@ public class AdminController : ControllerBase
         _adminService = adminService;
     }
 
-    [HttpPost("module")]
+    [HttpPost("CreateModule")]
     public async Task<IActionResult> CreateModule([FromBody] CreateModuleRequestDto requestDto)
     {
         var response = await _adminService.CreateModuleAsync(requestDto);

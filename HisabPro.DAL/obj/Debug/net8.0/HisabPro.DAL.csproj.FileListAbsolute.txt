@@ -15,3 +15,4 @@ D:\AdvanceProject\HisabPro\HisabPro.DAL\obj\Debug\net8.0\HisabPro.DAL.pdb
 D:\AdvanceProject\HisabPro\HisabPro.DAL\obj\Debug\net8.0\ref\HisabPro.DAL.dll
 D:\AdvanceProject\HisabPro\HisabPro.DAL\bin\Debug\net8.0\HisabPro.DAL.runtimeconfig.json
 D:\AdvanceProject\HisabPro\HisabPro.DAL\obj\Debug\net8.0\HisabPro.DAL.genruntimeconfig.cache
+d:\AdvanceProject\HisabPro\HisabPro.DAL\obj\Debug\net8.0\HisabPro.DAL.sourcelink.json

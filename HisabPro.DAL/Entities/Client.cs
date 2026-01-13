@@ -35,13 +35,11 @@ public class Client
     [MaxLength(50)]
     public string? City { get; set; }
 
-    [Column("state")]
-    [MaxLength(50)]
-    public string State { get; set; } = "Maharashtra";
+    [Column("countryid")]
+    public int CountryId { get; set; } = 1;
 
-    [Column("country")]
-    [MaxLength(50)]
-    public string Country { get; set; } = "India";
+    [Column("stateid")]
+    public int StateId { get; set; } = 1;
 
     [Column("gstin")]
     [MaxLength(20)]
@@ -59,4 +57,9 @@ public class Client
 
     [Column("activeat")]
     public DateTime ActiveAt { get; set; } = DateTime.UtcNow;
+
+    [ForeignKey("StateId")]
+    public State? State { get; set; }
+    [ForeignKey("CountryId")]
+    public Country? Country { get; set; }
 }

@@ -2,6 +2,8 @@ namespace HisabPro.DTO.Models;
 
 public class CreateClientRequestDto
 {
+    public int StateId { get; set; }
+    public int CountryId { get; set; }
     public string ClientName { get; set; } = string.Empty;
     public string? ContactPerson { get; set; }
     public string? Phone { get; set; }

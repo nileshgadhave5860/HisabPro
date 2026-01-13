@@ -1,0 +1,1 @@
+export const BalanceType = { Debit: 1, Credit: 2 };

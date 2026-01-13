@@ -1,0 +1,615 @@
+warn: 12-01-2026 22:52:06.579 CoreEventId.SensitiveDataLoggingEnabledWarning[10400] (Microsoft.EntityFrameworkCore.Infrastructure) 
+      Sensitive data logging is enabled. Log entries and exception messages may include sensitive application data; this mode should only be enabled during development.
+info: 12-01-2026 22:52:09.026 RelationalEventId.CommandExecuted[20101] (Microsoft.EntityFrameworkCore.Database.Command) 
+      Executed DbCommand (106ms) [Parameters=[@__p_0='7'], CommandType='Text', CommandTimeout='30']
+      SELECT p.partyid, p.accid, p.addr1, p.addr2, p.clientid, p.countryid, p.createdat, p.email, p.gstin, p.isactive, p.mobile, p.pan, p.partyname, p.partytypes, p.pin, p.stateid, p.updatedat
+      FROM gst.party AS p
+      WHERE p.partyid = @__p_0
+      LIMIT 1
+fail: 12-01-2026 22:52:43.844 RelationalEventId.CommandError[20102] (Microsoft.EntityFrameworkCore.Database.Command) 
+      Failed executing DbCommand (30,094ms) [Parameters=[@p3='7', @p0='qwqewe12312312', @p1='erterte131231', @p2='zczcxzxc12312' (Nullable = false)], CommandType='Text', CommandTimeout='30']
+      UPDATE gst.party SET addr1 = @p0, addr2 = @p1, partyname = @p2
+      WHERE partyid = @p3;
+fail: 12-01-2026 22:52:43.924 CoreEventId.SaveChangesFailed[10000] (Microsoft.EntityFrameworkCore.Update) 
+      An exception occurred in the database while saving changes for context type 'HisabPro.DAL.HisabProDbContext'.
+      System.InvalidOperationException: An exception has been raised that is likely due to a transient failure.
+       ---> Microsoft.EntityFrameworkCore.DbUpdateException: An error occurred while saving the entity changes. See the inner exception for details.
+       ---> Npgsql.NpgsqlException (0x80004005): Exception while reading from stream
+       ---> System.TimeoutException: Timeout during reading attempt
+         at Npgsql.Internal.NpgsqlConnector.ReadMessageLong(Boolean async, DataRowLoadingMode dataRowLoadingMode, Boolean readingNotifications, Boolean isReadingPrependedMessage)
+         at System.Runtime.CompilerServices.PoolingAsyncValueTaskMethodBuilder`1.StateMachineBox`1.System.Threading.Tasks.Sources.IValueTaskSource<TResult>.GetResult(Int16 token)
+         at Npgsql.NpgsqlDataReader.NextResult(Boolean async, Boolean isConsuming, CancellationToken cancellationToken)
+         at Npgsql.NpgsqlDataReader.NextResult(Boolean async, Boolean isConsuming, CancellationToken cancellationToken)
+         at Npgsql.NpgsqlCommand.ExecuteReader(Boolean async, CommandBehavior behavior, CancellationToken cancellationToken)
+         at Npgsql.NpgsqlCommand.ExecuteReader(Boolean async, CommandBehavior behavior, CancellationToken cancellationToken)
+         at Npgsql.NpgsqlCommand.ExecuteDbDataReaderAsync(CommandBehavior behavior, CancellationToken cancellationToken)
+         at Microsoft.EntityFrameworkCore.Storage.RelationalCommand.ExecuteReaderAsync(RelationalCommandParameterObject parameterObject, CancellationToken cancellationToken)
+         at Microsoft.EntityFrameworkCore.Storage.RelationalCommand.ExecuteReaderAsync(RelationalCommandParameterObject parameterObject, CancellationToken cancellationToken)
+         at Microsoft.EntityFrameworkCore.Update.ReaderModificationCommandBatch.ExecuteAsync(IRelationalConnection connection, CancellationToken cancellationToken)
+         --- End of inner exception stack trace ---
+         at Microsoft.EntityFrameworkCore.Update.ReaderModificationCommandBatch.ExecuteAsync(IRelationalConnection connection, CancellationToken cancellationToken)
+         at Microsoft.EntityFrameworkCore.Update.Internal.BatchExecutor.ExecuteAsync(IEnumerable`1 commandBatches, IRelationalConnection connection, CancellationToken cancellationToken)
+         at Microsoft.EntityFrameworkCore.Update.Internal.BatchExecutor.ExecuteAsync(IEnumerable`1 commandBatches, IRelationalConnection connection, CancellationToken cancellationToken)
+         at Microsoft.EntityFrameworkCore.Update.Internal.BatchExecutor.ExecuteAsync(IEnumerable`1 commandBatches, IRelationalConnection connection, CancellationToken cancellationToken)
+         at Microsoft.EntityFrameworkCore.ChangeTracking.Internal.StateManager.SaveChangesAsync(IList`1 entriesToSave, CancellationToken cancellationToken)
+         at Microsoft.EntityFrameworkCore.ChangeTracking.Internal.StateManager.SaveChangesAsync(StateManager stateManager, Boolean acceptAllChangesOnSuccess, CancellationToken cancellationToken)
+         at Npgsql.EntityFrameworkCore.PostgreSQL.Storage.Internal.NpgsqlExecutionStrategy.ExecuteAsync[TState,TResult](TState state, Func`4 operation, Func`4 verifySucceeded, CancellationToken cancellationToken)
+         --- End of inner exception stack trace ---
+         at Npgsql.EntityFrameworkCore.PostgreSQL.Storage.Internal.NpgsqlExecutionStrategy.ExecuteAsync[TState,TResult](TState state, Func`4 operation, Func`4 verifySucceeded, CancellationToken cancellationToken)
+         at Microsoft.EntityFrameworkCore.DbContext.SaveChangesAsync(Boolean acceptAllChangesOnSuccess, CancellationToken cancellationToken)
+warn: 12-01-2026 22:53:31.326 CoreEventId.SensitiveDataLoggingEnabledWarning[10400] (Microsoft.EntityFrameworkCore.Infrastructure) 
+      Sensitive data logging is enabled. Log entries and exception messages may include sensitive application data; this mode should only be enabled during development.
+info: 12-01-2026 22:53:33.242 RelationalEventId.CommandExecuted[20101] (Microsoft.EntityFrameworkCore.Database.Command) 
+      Executed DbCommand (68ms) [Parameters=[@__p_0='7'], CommandType='Text', CommandTimeout='30']
+      SELECT p.partyid, p.accid, p.addr1, p.addr2, p.clientid, p.countryid, p.createdat, p.email, p.gstin, p.isactive, p.mobile, p.pan, p.partyname, p.partytypes, p.pin, p.stateid, p.updatedat
+      FROM gst.party AS p
+      WHERE p.partyid = @__p_0
+      LIMIT 1
+fail: 12-01-2026 22:54:07.471 RelationalEventId.CommandError[20102] (Microsoft.EntityFrameworkCore.Database.Command) 
+      Failed executing DbCommand (30,077ms) [Parameters=[@p3='7', @p0='qwqewe12312312', @p1='erterte131231', @p2='zczcxzxc12312' (Nullable = false)], CommandType='Text', CommandTimeout='30']
+      UPDATE gst.party SET addr1 = @p0, addr2 = @p1, partyname = @p2
+      WHERE partyid = @p3;
+fail: 12-01-2026 22:54:07.545 CoreEventId.SaveChangesFailed[10000] (Microsoft.EntityFrameworkCore.Update) 
+      An exception occurred in the database while saving changes for context type 'HisabPro.DAL.HisabProDbContext'.
+      System.InvalidOperationException: An exception has been raised that is likely due to a transient failure.
+       ---> Microsoft.EntityFrameworkCore.DbUpdateException: An error occurred while saving the entity changes. See the inner exception for details.
+       ---> Npgsql.NpgsqlException (0x80004005): Exception while reading from stream
+       ---> System.TimeoutException: Timeout during reading attempt
+         at Npgsql.Internal.NpgsqlConnector.ReadMessageLong(Boolean async, DataRowLoadingMode dataRowLoadingMode, Boolean readingNotifications, Boolean isReadingPrependedMessage)
+         at System.Runtime.CompilerServices.PoolingAsyncValueTaskMethodBuilder`1.StateMachineBox`1.System.Threading.Tasks.Sources.IValueTaskSource<TResult>.GetResult(Int16 token)
+         at Npgsql.NpgsqlDataReader.NextResult(Boolean async, Boolean isConsuming, CancellationToken cancellationToken)
+         at Npgsql.NpgsqlDataReader.NextResult(Boolean async, Boolean isConsuming, CancellationToken cancellationToken)
+         at Npgsql.NpgsqlCommand.ExecuteReader(Boolean async, CommandBehavior behavior, CancellationToken cancellationToken)
+         at Npgsql.NpgsqlCommand.ExecuteReader(Boolean async, CommandBehavior behavior, CancellationToken cancellationToken)
+         at Npgsql.NpgsqlCommand.ExecuteDbDataReaderAsync(CommandBehavior behavior, CancellationToken cancellationToken)
+         at Microsoft.EntityFrameworkCore.Storage.RelationalCommand.ExecuteReaderAsync(RelationalCommandParameterObject parameterObject, CancellationToken cancellationToken)
+         at Microsoft.EntityFrameworkCore.Storage.RelationalCommand.ExecuteReaderAsync(RelationalCommandParameterObject parameterObject, CancellationToken cancellationToken)
+         at Microsoft.EntityFrameworkCore.Update.ReaderModificationCommandBatch.ExecuteAsync(IRelationalConnection connection, CancellationToken cancellationToken)
+         --- End of inner exception stack trace ---
+         at Microsoft.EntityFrameworkCore.Update.ReaderModificationCommandBatch.ExecuteAsync(IRelationalConnection connection, CancellationToken cancellationToken)
+         at Microsoft.EntityFrameworkCore.Update.Internal.BatchExecutor.ExecuteAsync(IEnumerable`1 commandBatches, IRelationalConnection connection, CancellationToken cancellationToken)
+         at Microsoft.EntityFrameworkCore.Update.Internal.BatchExecutor.ExecuteAsync(IEnumerable`1 commandBatches, IRelationalConnection connection, CancellationToken cancellationToken)
+         at Microsoft.EntityFrameworkCore.Update.Internal.BatchExecutor.ExecuteAsync(IEnumerable`1 commandBatches, IRelationalConnection connection, CancellationToken cancellationToken)
+         at Microsoft.EntityFrameworkCore.ChangeTracking.Internal.StateManager.SaveChangesAsync(IList`1 entriesToSave, CancellationToken cancellationToken)
+         at Microsoft.EntityFrameworkCore.ChangeTracking.Internal.StateManager.SaveChangesAsync(StateManager stateManager, Boolean acceptAllChangesOnSuccess, CancellationToken cancellationToken)
+         at Npgsql.EntityFrameworkCore.PostgreSQL.Storage.Internal.NpgsqlExecutionStrategy.ExecuteAsync[TState,TResult](TState state, Func`4 operation, Func`4 verifySucceeded, CancellationToken cancellationToken)
+         --- End of inner exception stack trace ---
+         at Npgsql.EntityFrameworkCore.PostgreSQL.Storage.Internal.NpgsqlExecutionStrategy.ExecuteAsync[TState,TResult](TState state, Func`4 operation, Func`4 verifySucceeded, CancellationToken cancellationToken)
+         at Microsoft.EntityFrameworkCore.DbContext.SaveChangesAsync(Boolean acceptAllChangesOnSuccess, CancellationToken cancellationToken)
+warn: 12-01-2026 22:54:43.670 CoreEventId.SensitiveDataLoggingEnabledWarning[10400] (Microsoft.EntityFrameworkCore.Infrastructure) 
+      Sensitive data logging is enabled. Log entries and exception messages may include sensitive application data; this mode should only be enabled during development.
+info: 12-01-2026 22:54:45.311 RelationalEventId.CommandExecuted[20101] (Microsoft.EntityFrameworkCore.Database.Command) 
+      Executed DbCommand (69ms) [Parameters=[@__p_0='7'], CommandType='Text', CommandTimeout='30']
+      SELECT p.partyid, p.accid, p.addr1, p.addr2, p.clientid, p.countryid, p.createdat, p.email, p.gstin, p.isactive, p.mobile, p.pan, p.partyname, p.partytypes, p.pin, p.stateid, p.updatedat
+      FROM gst.party AS p
+      WHERE p.partyid = @__p_0
+      LIMIT 1
+warn: 12-01-2026 22:57:29.719 CoreEventId.SensitiveDataLoggingEnabledWarning[10400] (Microsoft.EntityFrameworkCore.Infrastructure) 
+      Sensitive data logging is enabled. Log entries and exception messages may include sensitive application data; this mode should only be enabled during development.
+info: 12-01-2026 22:57:31.546 RelationalEventId.CommandExecuted[20101] (Microsoft.EntityFrameworkCore.Database.Command) 
+      Executed DbCommand (62ms) [Parameters=[@__p_0='7'], CommandType='Text', CommandTimeout='30']
+      SELECT p.partyid, p.accid, p.addr1, p.addr2, p.clientid, p.countryid, p.createdat, p.email, p.gstin, p.isactive, p.mobile, p.pan, p.partyname, p.partytypes, p.pin, p.stateid, p.updatedat
+      FROM gst.party AS p
+      WHERE p.partyid = @__p_0
+      LIMIT 1
+fail: 12-01-2026 22:57:40.691 RelationalEventId.CommandError[20102] (Microsoft.EntityFrameworkCore.Database.Command) 
+      Failed executing DbCommand (25ms) [Parameters=[@p4='7', @p0='qwqewe12312312', @p1='erterte131231', @p2='zczcxzxc12312' (Nullable = false), @p3='[object Object]' (Nullable = false) (DbType = Object)], CommandType='Text', CommandTimeout='30']
+      UPDATE gst.party SET addr1 = @p0, addr2 = @p1, partyname = @p2, partytypes = @p3
+      WHERE partyid = @p4;
+fail: 12-01-2026 22:57:40.767 CoreEventId.SaveChangesFailed[10000] (Microsoft.EntityFrameworkCore.Update) 
+      An exception occurred in the database while saving changes for context type 'HisabPro.DAL.HisabProDbContext'.
+      Microsoft.EntityFrameworkCore.DbUpdateException: An error occurred while saving the entity changes. See the inner exception for details.
+       ---> Npgsql.PostgresException (0x80004005): 22P02: invalid input syntax for type json
+      
+      DETAIL: Detail redacted as it may contain sensitive data. Specify 'Include Error Detail' in the connection string to include this information.
+         at Npgsql.Internal.NpgsqlConnector.ReadMessageLong(Boolean async, DataRowLoadingMode dataRowLoadingMode, Boolean readingNotifications, Boolean isReadingPrependedMessage)
+         at System.Runtime.CompilerServices.PoolingAsyncValueTaskMethodBuilder`1.StateMachineBox`1.System.Threading.Tasks.Sources.IValueTaskSource<TResult>.GetResult(Int16 token)
+         at Npgsql.NpgsqlDataReader.NextResult(Boolean async, Boolean isConsuming, CancellationToken cancellationToken)
+         at Npgsql.NpgsqlDataReader.NextResult(Boolean async, Boolean isConsuming, CancellationToken cancellationToken)
+         at Npgsql.NpgsqlCommand.ExecuteReader(Boolean async, CommandBehavior behavior, CancellationToken cancellationToken)
+         at Npgsql.NpgsqlCommand.ExecuteReader(Boolean async, CommandBehavior behavior, CancellationToken cancellationToken)
+         at Npgsql.NpgsqlCommand.ExecuteDbDataReaderAsync(CommandBehavior behavior, CancellationToken cancellationToken)
+         at Microsoft.EntityFrameworkCore.Storage.RelationalCommand.ExecuteReaderAsync(RelationalCommandParameterObject parameterObject, CancellationToken cancellationToken)
+         at Microsoft.EntityFrameworkCore.Storage.RelationalCommand.ExecuteReaderAsync(RelationalCommandParameterObject parameterObject, CancellationToken cancellationToken)
+         at Microsoft.EntityFrameworkCore.Update.ReaderModificationCommandBatch.ExecuteAsync(IRelationalConnection connection, CancellationToken cancellationToken)
+        Exception data:
+          Severity: ERROR
+          SqlState: 22P02
+          MessageText: invalid input syntax for type json
+          Detail: Detail redacted as it may contain sensitive data. Specify 'Include Error Detail' in the connection string to include this information.
+          Where: JSON data, line 1: [object...
+          File: json.c
+          Line: 1269
+          Routine: report_invalid_token
+         --- End of inner exception stack trace ---
+         at Microsoft.EntityFrameworkCore.Update.ReaderModificationCommandBatch.ExecuteAsync(IRelationalConnection connection, CancellationToken cancellationToken)
+         at Microsoft.EntityFrameworkCore.Update.Internal.BatchExecutor.ExecuteAsync(IEnumerable`1 commandBatches, IRelationalConnection connection, CancellationToken cancellationToken)
+         at Microsoft.EntityFrameworkCore.Update.Internal.BatchExecutor.ExecuteAsync(IEnumerable`1 commandBatches, IRelationalConnection connection, CancellationToken cancellationToken)
+         at Microsoft.EntityFrameworkCore.Update.Internal.BatchExecutor.ExecuteAsync(IEnumerable`1 commandBatches, IRelationalConnection connection, CancellationToken cancellationToken)
+         at Microsoft.EntityFrameworkCore.ChangeTracking.Internal.StateManager.SaveChangesAsync(IList`1 entriesToSave, CancellationToken cancellationToken)
+         at Microsoft.EntityFrameworkCore.ChangeTracking.Internal.StateManager.SaveChangesAsync(StateManager stateManager, Boolean acceptAllChangesOnSuccess, CancellationToken cancellationToken)
+         at Npgsql.EntityFrameworkCore.PostgreSQL.Storage.Internal.NpgsqlExecutionStrategy.ExecuteAsync[TState,TResult](TState state, Func`4 operation, Func`4 verifySucceeded, CancellationToken cancellationToken)
+         at Microsoft.EntityFrameworkCore.DbContext.SaveChangesAsync(Boolean acceptAllChangesOnSuccess, CancellationToken cancellationToken)
+warn: 12-01-2026 22:58:39.235 CoreEventId.SensitiveDataLoggingEnabledWarning[10400] (Microsoft.EntityFrameworkCore.Infrastructure) 
+      Sensitive data logging is enabled. Log entries and exception messages may include sensitive application data; this mode should only be enabled during development.
+info: 12-01-2026 22:58:40.889 RelationalEventId.CommandExecuted[20101] (Microsoft.EntityFrameworkCore.Database.Command) 
+      Executed DbCommand (72ms) [Parameters=[@__p_0='7'], CommandType='Text', CommandTimeout='30']
+      SELECT p.partyid, p.accid, p.addr1, p.addr2, p.clientid, p.countryid, p.createdat, p.email, p.gstin, p.isactive, p.mobile, p.pan, p.partyname, p.partytypes, p.pin, p.stateid, p.updatedat
+      FROM gst.party AS p
+      WHERE p.partyid = @__p_0
+      LIMIT 1
+fail: 12-01-2026 22:59:15.673 RelationalEventId.CommandError[20102] (Microsoft.EntityFrameworkCore.Database.Command) 
+      Failed executing DbCommand (31,535ms) [Parameters=[@p3='7', @p0='qwqewe12312312', @p1='erterte131231', @p2='zczcxzxc12312' (Nullable = false)], CommandType='Text', CommandTimeout='30']
+      UPDATE gst.party SET addr1 = @p0, addr2 = @p1, partyname = @p2
+      WHERE partyid = @p3;
+info: 12-01-2026 22:59:16.526 RelationalEventId.CommandExecuted[20101] (Microsoft.EntityFrameworkCore.Database.Command) 
+      Executed DbCommand (19ms) [Parameters=[@__p_0='7'], CommandType='Text', CommandTimeout='30']
+      SELECT p.partyid, p.accid, p.addr1, p.addr2, p.clientid, p.countryid, p.createdat, p.email, p.gstin, p.isactive, p.mobile, p.pan, p.partyname, p.partytypes, p.pin, p.stateid, p.updatedat
+      FROM gst.party AS p
+      WHERE p.partyid = @__p_0
+      LIMIT 1
+fail: 12-01-2026 22:59:19.607 CoreEventId.SaveChangesFailed[10000] (Microsoft.EntityFrameworkCore.Update) 
+      An exception occurred in the database while saving changes for context type 'HisabPro.DAL.HisabProDbContext'.
+      System.InvalidOperationException: An exception has been raised that is likely due to a transient failure.
+       ---> Microsoft.EntityFrameworkCore.DbUpdateException: An error occurred while saving the entity changes. See the inner exception for details.
+       ---> Npgsql.NpgsqlException (0x80004005): Exception while reading from stream
+       ---> System.TimeoutException: Timeout during reading attempt
+         at Npgsql.Internal.NpgsqlConnector.ReadMessageLong(Boolean async, DataRowLoadingMode dataRowLoadingMode, Boolean readingNotifications, Boolean isReadingPrependedMessage)
+         at System.Runtime.CompilerServices.PoolingAsyncValueTaskMethodBuilder`1.StateMachineBox`1.System.Threading.Tasks.Sources.IValueTaskSource<TResult>.GetResult(Int16 token)
+         at Npgsql.NpgsqlDataReader.NextResult(Boolean async, Boolean isConsuming, CancellationToken cancellationToken)
+         at Npgsql.NpgsqlDataReader.NextResult(Boolean async, Boolean isConsuming, CancellationToken cancellationToken)
+         at Npgsql.NpgsqlCommand.ExecuteReader(Boolean async, CommandBehavior behavior, CancellationToken cancellationToken)
+         at Npgsql.NpgsqlCommand.ExecuteReader(Boolean async, CommandBehavior behavior, CancellationToken cancellationToken)
+         at Npgsql.NpgsqlCommand.ExecuteDbDataReaderAsync(CommandBehavior behavior, CancellationToken cancellationToken)
+         at Microsoft.EntityFrameworkCore.Storage.RelationalCommand.ExecuteReaderAsync(RelationalCommandParameterObject parameterObject, CancellationToken cancellationToken)
+         at Microsoft.EntityFrameworkCore.Storage.RelationalCommand.ExecuteReaderAsync(RelationalCommandParameterObject parameterObject, CancellationToken cancellationToken)
+         at Microsoft.EntityFrameworkCore.Update.ReaderModificationCommandBatch.ExecuteAsync(IRelationalConnection connection, CancellationToken cancellationToken)
+         --- End of inner exception stack trace ---
+         at Microsoft.EntityFrameworkCore.Update.ReaderModificationCommandBatch.ExecuteAsync(IRelationalConnection connection, CancellationToken cancellationToken)
+         at Microsoft.EntityFrameworkCore.Update.Internal.BatchExecutor.ExecuteAsync(IEnumerable`1 commandBatches, IRelationalConnection connection, CancellationToken cancellationToken)
+         at Microsoft.EntityFrameworkCore.Update.Internal.BatchExecutor.ExecuteAsync(IEnumerable`1 commandBatches, IRelationalConnection connection, CancellationToken cancellationToken)
+         at Microsoft.EntityFrameworkCore.Update.Internal.BatchExecutor.ExecuteAsync(IEnumerable`1 commandBatches, IRelationalConnection connection, CancellationToken cancellationToken)
+         at Microsoft.EntityFrameworkCore.ChangeTracking.Internal.StateManager.SaveChangesAsync(IList`1 entriesToSave, CancellationToken cancellationToken)
+         at Microsoft.EntityFrameworkCore.ChangeTracking.Internal.StateManager.SaveChangesAsync(StateManager stateManager, Boolean acceptAllChangesOnSuccess, CancellationToken cancellationToken)
+         at Npgsql.EntityFrameworkCore.PostgreSQL.Storage.Internal.NpgsqlExecutionStrategy.ExecuteAsync[TState,TResult](TState state, Func`4 operation, Func`4 verifySucceeded, CancellationToken cancellationToken)
+         --- End of inner exception stack trace ---
+         at Npgsql.EntityFrameworkCore.PostgreSQL.Storage.Internal.NpgsqlExecutionStrategy.ExecuteAsync[TState,TResult](TState state, Func`4 operation, Func`4 verifySucceeded, CancellationToken cancellationToken)
+         at Microsoft.EntityFrameworkCore.DbContext.SaveChangesAsync(Boolean acceptAllChangesOnSuccess, CancellationToken cancellationToken)
+warn: 12-01-2026 23:01:49.918 CoreEventId.SensitiveDataLoggingEnabledWarning[10400] (Microsoft.EntityFrameworkCore.Infrastructure) 
+      Sensitive data logging is enabled. Log entries and exception messages may include sensitive application data; this mode should only be enabled during development.
+info: 12-01-2026 23:01:51.650 RelationalEventId.CommandExecuted[20101] (Microsoft.EntityFrameworkCore.Database.Command) 
+      Executed DbCommand (62ms) [Parameters=[@__p_0='7'], CommandType='Text', CommandTimeout='30']
+      SELECT p.partyid, p.accid, p.addr1, p.addr2, p.clientid, p.countryid, p.createdat, p.email, p.gstin, p.isactive, p.mobile, p.pan, p.partyname, p.partytypes, p.pin, p.stateid, p.updatedat
+      FROM gst.party AS p
+      WHERE p.partyid = @__p_0
+      LIMIT 1
+fail: 12-01-2026 23:01:59.926 RelationalEventId.CommandError[20102] (Microsoft.EntityFrameworkCore.Database.Command) 
+      Failed executing DbCommand (19ms) [Parameters=[@p4='7', @p0='qwqewe12312312', @p1='erterte131231', @p2='zczcxzxc12312adsa' (Nullable = false), @p3='[object Object]' (Nullable = false) (DbType = Object)], CommandType='Text', CommandTimeout='30']
+      UPDATE gst.party SET addr1 = @p0, addr2 = @p1, partyname = @p2, partytypes = @p3
+      WHERE partyid = @p4;
+fail: 12-01-2026 23:02:00.010 CoreEventId.SaveChangesFailed[10000] (Microsoft.EntityFrameworkCore.Update) 
+      An exception occurred in the database while saving changes for context type 'HisabPro.DAL.HisabProDbContext'.
+      Microsoft.EntityFrameworkCore.DbUpdateException: An error occurred while saving the entity changes. See the inner exception for details.
+       ---> Npgsql.PostgresException (0x80004005): 22P02: invalid input syntax for type json
+      
+      DETAIL: Detail redacted as it may contain sensitive data. Specify 'Include Error Detail' in the connection string to include this information.
+         at Npgsql.Internal.NpgsqlConnector.ReadMessageLong(Boolean async, DataRowLoadingMode dataRowLoadingMode, Boolean readingNotifications, Boolean isReadingPrependedMessage)
+         at System.Runtime.CompilerServices.PoolingAsyncValueTaskMethodBuilder`1.StateMachineBox`1.System.Threading.Tasks.Sources.IValueTaskSource<TResult>.GetResult(Int16 token)
+         at Npgsql.NpgsqlDataReader.NextResult(Boolean async, Boolean isConsuming, CancellationToken cancellationToken)
+         at Npgsql.NpgsqlDataReader.NextResult(Boolean async, Boolean isConsuming, CancellationToken cancellationToken)
+         at Npgsql.NpgsqlCommand.ExecuteReader(Boolean async, CommandBehavior behavior, CancellationToken cancellationToken)
+         at Npgsql.NpgsqlCommand.ExecuteReader(Boolean async, CommandBehavior behavior, CancellationToken cancellationToken)
+         at Npgsql.NpgsqlCommand.ExecuteDbDataReaderAsync(CommandBehavior behavior, CancellationToken cancellationToken)
+         at Microsoft.EntityFrameworkCore.Storage.RelationalCommand.ExecuteReaderAsync(RelationalCommandParameterObject parameterObject, CancellationToken cancellationToken)
+         at Microsoft.EntityFrameworkCore.Storage.RelationalCommand.ExecuteReaderAsync(RelationalCommandParameterObject parameterObject, CancellationToken cancellationToken)
+         at Microsoft.EntityFrameworkCore.Update.ReaderModificationCommandBatch.ExecuteAsync(IRelationalConnection connection, CancellationToken cancellationToken)
+        Exception data:
+          Severity: ERROR
+          SqlState: 22P02
+          MessageText: invalid input syntax for type json
+          Detail: Detail redacted as it may contain sensitive data. Specify 'Include Error Detail' in the connection string to include this information.
+          Where: JSON data, line 1: [object...
+          File: json.c
+          Line: 1269
+          Routine: report_invalid_token
+         --- End of inner exception stack trace ---
+         at Microsoft.EntityFrameworkCore.Update.ReaderModificationCommandBatch.ExecuteAsync(IRelationalConnection connection, CancellationToken cancellationToken)
+         at Microsoft.EntityFrameworkCore.Update.Internal.BatchExecutor.ExecuteAsync(IEnumerable`1 commandBatches, IRelationalConnection connection, CancellationToken cancellationToken)
+         at Microsoft.EntityFrameworkCore.Update.Internal.BatchExecutor.ExecuteAsync(IEnumerable`1 commandBatches, IRelationalConnection connection, CancellationToken cancellationToken)
+         at Microsoft.EntityFrameworkCore.Update.Internal.BatchExecutor.ExecuteAsync(IEnumerable`1 commandBatches, IRelationalConnection connection, CancellationToken cancellationToken)
+         at Microsoft.EntityFrameworkCore.ChangeTracking.Internal.StateManager.SaveChangesAsync(IList`1 entriesToSave, CancellationToken cancellationToken)
+         at Microsoft.EntityFrameworkCore.ChangeTracking.Internal.StateManager.SaveChangesAsync(StateManager stateManager, Boolean acceptAllChangesOnSuccess, CancellationToken cancellationToken)
+         at Npgsql.EntityFrameworkCore.PostgreSQL.Storage.Internal.NpgsqlExecutionStrategy.ExecuteAsync[TState,TResult](TState state, Func`4 operation, Func`4 verifySucceeded, CancellationToken cancellationToken)
+         at Microsoft.EntityFrameworkCore.DbContext.SaveChangesAsync(Boolean acceptAllChangesOnSuccess, CancellationToken cancellationToken)
+warn: 13-01-2026 07:41:04.271 CoreEventId.SensitiveDataLoggingEnabledWarning[10400] (Microsoft.EntityFrameworkCore.Infrastructure) 
+      Sensitive data logging is enabled. Log entries and exception messages may include sensitive application data; this mode should only be enabled during development.
+info: 13-01-2026 07:41:05.564 RelationalEventId.CommandExecuted[20101] (Microsoft.EntityFrameworkCore.Database.Command) 
+      Executed DbCommand (135ms) [Parameters=[@__userName_0='8668935751'], CommandType='Text', CommandTimeout='30']
+      SELECT u.userid, u.clientid, u.createdat, u.fullname, u.isadmin, u.passwordhash, u.roleid, u.username, r.roleid, r.clientid, r.isadmin, r.moduleconfig, r.rolename, c.clientid, c.activeat, c.address, c.city, c.clientname, c.contactperson, c.countryid, c.createdat, c.email, c.gstin, c.isactive, c.pan, c.phone, c.stateid
+      FROM users AS u
+      INNER JOIN roles AS r ON u.roleid = r.roleid
+      INNER JOIN clients AS c ON u.clientid = c.clientid
+      WHERE u.username = @__userName_0
+      LIMIT 1
+info: 13-01-2026 07:41:06.212 RelationalEventId.CommandExecuted[20101] (Microsoft.EntityFrameworkCore.Database.Command) 
+      Executed DbCommand (20ms) [Parameters=[@__clientId_0='1'], CommandType='Text', CommandTimeout='30']
+      SELECT y.yearid, y.clientid, y.createdat, y.isactive, y.updatedat, y.yearvalue
+      FROM yearmaster AS y
+      WHERE y.clientid = @__clientId_0 AND y.isactive
+      ORDER BY y.yearvalue DESC
+      LIMIT 1
+info: 13-01-2026 07:41:06.377 RelationalEventId.CommandExecuted[20101] (Microsoft.EntityFrameworkCore.Database.Command) 
+      Executed DbCommand (15ms) [Parameters=[@__p_0='2'], CommandType='Text', CommandTimeout='30']
+      SELECT r.roleid, r.clientid, r.isadmin, r.moduleconfig, r.rolename
+      FROM roles AS r
+      WHERE r.roleid = @__p_0
+      LIMIT 1
+warn: 13-01-2026 07:41:06.513 RelationalEventId.MultipleCollectionIncludeWarning[20504] (Microsoft.EntityFrameworkCore.Query) 
+      Compiling a query which loads related collections for more than one collection navigation, either via 'Include' or through projection, but no 'QuerySplittingBehavior' has been configured. By default, Entity Framework will use 'QuerySplittingBehavior.SingleQuery', which can potentially result in slow query performance. See https://go.microsoft.com/fwlink/?linkid=2134277 for more information. To identify the query that's triggering this warning call 'ConfigureWarnings(w => w.Throw(RelationalEventId.MultipleCollectionIncludeWarning))'.
+info: 13-01-2026 07:41:06.602 RelationalEventId.CommandExecuted[20101] (Microsoft.EntityFrameworkCore.Database.Command) 
+      Executed DbCommand (77ms) [Parameters=[@__menuIds_0={ '4', '2', '3', '1' } (DbType = Object)], CommandType='Text', CommandTimeout='30']
+      SELECT m.moduleid, m.createdat, m.description, m.isactive, m.modulename, t.sectionid, t.createdat, t.description, t.isactive, t.moduleid, t.sectionname, t.menuid, t.createdat0, t.displayorder, t.icon, t.isactive0, t.menuname, t.routepath, t.sectionid0
+      FROM modules AS m
+      LEFT JOIN (
+          SELECT s0.sectionid, s0.createdat, s0.description, s0.isactive, s0.moduleid, s0.sectionname, m1.menuid, m1.createdat AS createdat0, m1.displayorder, m1.icon, m1.isactive AS isactive0, m1.menuname, m1.routepath, m1.sectionid AS sectionid0
+          FROM sections AS s0
+          LEFT JOIN menus AS m1 ON s0.sectionid = m1.sectionid
+      ) AS t ON m.moduleid = t.moduleid
+      WHERE m.isactive AND EXISTS (
+          SELECT 1
+          FROM sections AS s
+          WHERE m.moduleid = s.moduleid AND EXISTS (
+              SELECT 1
+              FROM menus AS m0
+              WHERE s.sectionid = m0.sectionid AND m0.menuid = ANY (@__menuIds_0) AND m0.isactive) AND s.isactive)
+      ORDER BY m.modulename, m.moduleid, t.sectionid
+info: 13-01-2026 07:41:06.769 RelationalEventId.CommandExecuted[20101] (Microsoft.EntityFrameworkCore.Database.Command) 
+      Executed DbCommand (16ms) [Parameters=[@__p_0='2'], CommandType='Text', CommandTimeout='30']
+      SELECT r.roleid, r.clientid, r.isadmin, r.moduleconfig, r.rolename
+      FROM roles AS r
+      WHERE r.roleid = @__p_0
+      LIMIT 1
+info: 13-01-2026 07:41:06.790 RelationalEventId.CommandExecuted[20101] (Microsoft.EntityFrameworkCore.Database.Command) 
+      Executed DbCommand (17ms) [Parameters=[@__menuIds_0={ '4', '2', '3', '1' } (DbType = Object)], CommandType='Text', CommandTimeout='30']
+      SELECT m.moduleid, m.createdat, m.description, m.isactive, m.modulename, t.sectionid, t.createdat, t.description, t.isactive, t.moduleid, t.sectionname, t.menuid, t.createdat0, t.displayorder, t.icon, t.isactive0, t.menuname, t.routepath, t.sectionid0
+      FROM modules AS m
+      LEFT JOIN (
+          SELECT s0.sectionid, s0.createdat, s0.description, s0.isactive, s0.moduleid, s0.sectionname, m1.menuid, m1.createdat AS createdat0, m1.displayorder, m1.icon, m1.isactive AS isactive0, m1.menuname, m1.routepath, m1.sectionid AS sectionid0
+          FROM sections AS s0
+          LEFT JOIN menus AS m1 ON s0.sectionid = m1.sectionid
+      ) AS t ON m.moduleid = t.moduleid
+      WHERE m.isactive AND EXISTS (
+          SELECT 1
+          FROM sections AS s
+          WHERE m.moduleid = s.moduleid AND EXISTS (
+              SELECT 1
+              FROM menus AS m0
+              WHERE s.sectionid = m0.sectionid AND m0.menuid = ANY (@__menuIds_0) AND m0.isactive) AND s.isactive)
+      ORDER BY m.modulename, m.moduleid, t.sectionid
+info: 13-01-2026 07:41:09.500 RelationalEventId.CommandExecuted[20101] (Microsoft.EntityFrameworkCore.Database.Command) 
+      Executed DbCommand (21ms) [Parameters=[@__p_0='2'], CommandType='Text', CommandTimeout='30']
+      SELECT r.roleid, r.clientid, r.isadmin, r.moduleconfig, r.rolename
+      FROM roles AS r
+      WHERE r.roleid = @__p_0
+      LIMIT 1
+info: 13-01-2026 07:41:09.556 RelationalEventId.CommandExecuted[20101] (Microsoft.EntityFrameworkCore.Database.Command) 
+      Executed DbCommand (18ms) [Parameters=[@__menuIds_0={ '4', '2', '3', '1' } (DbType = Object)], CommandType='Text', CommandTimeout='30']
+      SELECT m.moduleid, m.createdat, m.description, m.isactive, m.modulename, t.sectionid, t.createdat, t.description, t.isactive, t.moduleid, t.sectionname, t.menuid, t.createdat0, t.displayorder, t.icon, t.isactive0, t.menuname, t.routepath, t.sectionid0
+      FROM modules AS m
+      LEFT JOIN (
+          SELECT s0.sectionid, s0.createdat, s0.description, s0.isactive, s0.moduleid, s0.sectionname, m1.menuid, m1.createdat AS createdat0, m1.displayorder, m1.icon, m1.isactive AS isactive0, m1.menuname, m1.routepath, m1.sectionid AS sectionid0
+          FROM sections AS s0
+          LEFT JOIN menus AS m1 ON s0.sectionid = m1.sectionid
+      ) AS t ON m.moduleid = t.moduleid
+      WHERE m.isactive AND EXISTS (
+          SELECT 1
+          FROM sections AS s
+          WHERE m.moduleid = s.moduleid AND EXISTS (
+              SELECT 1
+              FROM menus AS m0
+              WHERE s.sectionid = m0.sectionid AND m0.menuid = ANY (@__menuIds_0) AND m0.isactive) AND s.isactive)
+      ORDER BY m.modulename, m.moduleid, t.sectionid
+info: 13-01-2026 07:41:09.624 RelationalEventId.CommandExecuted[20101] (Microsoft.EntityFrameworkCore.Database.Command) 
+      Executed DbCommand (14ms) [Parameters=[], CommandType='Text', CommandTimeout='30']
+      SELECT c.countryid AS "CountryId", c.countryname AS "CountryName"
+      FROM country AS c
+      ORDER BY c.countryname
+info: 13-01-2026 07:41:09.627 RelationalEventId.CommandExecuted[20101] (Microsoft.EntityFrameworkCore.Database.Command) 
+      Executed DbCommand (16ms) [Parameters=[], CommandType='Text', CommandTimeout='30']
+      SELECT p.partytypeid AS "PartyTypeId", p.typename AS "TypeName"
+      FROM partytype AS p
+      WHERE p.isactive
+      ORDER BY p.typename
+info: 13-01-2026 07:41:09.633 RelationalEventId.CommandExecuted[20101] (Microsoft.EntityFrameworkCore.Database.Command) 
+      Executed DbCommand (28ms) [Parameters=[@__clientId_0='1'], CommandType='Text', CommandTimeout='30']
+      SELECT p.partyid AS "PartyId", p.clientid AS "ClientId", p.partyname AS "PartyName", p.gstin AS "Gstin", p.pan AS "Pan", p.addr1 AS "Addr1", p.addr2 AS "Addr2", p.countryid AS "CountryId", p.stateid AS "StateId", p.pin AS "Pin", p.email AS "Email", p.mobile AS "Mobile", p.partytypes AS "PartyTypes", c.countryname AS "CountryName", s.statename AS "StateName", COALESCE((
+          SELECT CASE
+              WHEN l.debit > 0.0 THEN l.debit
+              ELSE l.credit
+          END
+          FROM acc.ledger AS l
+          INNER JOIN acc.account AS a0 ON l.accid = a0.accid
+          WHERE a.accid = l.accid AND a0.opening_balance_trxid = l.trxid
+          LIMIT 1), 0.0) AS "OpeningBalance", COALESCE((
+          SELECT CASE
+              WHEN l0.debit > 0.0 THEN 1
+              ELSE 2
+          END
+          FROM acc.ledger AS l0
+          INNER JOIN acc.account AS a1 ON l0.accid = a1.accid
+          WHERE a.accid = l0.accid AND a1.opening_balance_trxid = l0.trxid
+          LIMIT 1), 0) AS "OpeningBalanceType"
+      FROM gst.party AS p
+      LEFT JOIN country AS c ON p.countryid = c.countryid
+      LEFT JOIN state AS s ON p.stateid = s.stateid
+      INNER JOIN acc.account AS a ON p.accid = a.accid
+      WHERE p.clientid = @__clientId_0 AND p.isactive
+      ORDER BY p.partyid
+info: 13-01-2026 07:41:09.669 RelationalEventId.CommandExecuted[20101] (Microsoft.EntityFrameworkCore.Database.Command) 
+      Executed DbCommand (23ms) [Parameters=[], CommandType='Text', CommandTimeout='30']
+      SELECT p.partytypeid AS "PartyTypeId", p.typename AS "TypeName"
+      FROM partytype AS p
+      WHERE p.isactive
+      ORDER BY p.typename
+info: 13-01-2026 07:41:09.678 RelationalEventId.CommandExecuted[20101] (Microsoft.EntityFrameworkCore.Database.Command) 
+      Executed DbCommand (27ms) [Parameters=[], CommandType='Text', CommandTimeout='30']
+      SELECT c.countryid AS "CountryId", c.countryname AS "CountryName"
+      FROM country AS c
+      ORDER BY c.countryname
+info: 13-01-2026 07:41:09.745 RelationalEventId.CommandExecuted[20101] (Microsoft.EntityFrameworkCore.Database.Command) 
+      Executed DbCommand (23ms) [Parameters=[@__clientId_0='1'], CommandType='Text', CommandTimeout='30']
+      SELECT p.partyid AS "PartyId", p.clientid AS "ClientId", p.partyname AS "PartyName", p.gstin AS "Gstin", p.pan AS "Pan", p.addr1 AS "Addr1", p.addr2 AS "Addr2", p.countryid AS "CountryId", p.stateid AS "StateId", p.pin AS "Pin", p.email AS "Email", p.mobile AS "Mobile", p.partytypes AS "PartyTypes", c.countryname AS "CountryName", s.statename AS "StateName", COALESCE((
+          SELECT CASE
+              WHEN l.debit > 0.0 THEN l.debit
+              ELSE l.credit
+          END
+          FROM acc.ledger AS l
+          INNER JOIN acc.account AS a0 ON l.accid = a0.accid
+          WHERE a.accid = l.accid AND a0.opening_balance_trxid = l.trxid
+          LIMIT 1), 0.0) AS "OpeningBalance", COALESCE((
+          SELECT CASE
+              WHEN l0.debit > 0.0 THEN 1
+              ELSE 2
+          END
+          FROM acc.ledger AS l0
+          INNER JOIN acc.account AS a1 ON l0.accid = a1.accid
+          WHERE a.accid = l0.accid AND a1.opening_balance_trxid = l0.trxid
+          LIMIT 1), 0) AS "OpeningBalanceType"
+      FROM gst.party AS p
+      LEFT JOIN country AS c ON p.countryid = c.countryid
+      LEFT JOIN state AS s ON p.stateid = s.stateid
+      INNER JOIN acc.account AS a ON p.accid = a.accid
+      WHERE p.clientid = @__clientId_0 AND p.isactive
+      ORDER BY p.partyid
+info: 13-01-2026 07:41:15.415 RelationalEventId.CommandExecuted[20101] (Microsoft.EntityFrameworkCore.Database.Command) 
+      Executed DbCommand (16ms) [Parameters=[@__countryId_0='1'], CommandType='Text', CommandTimeout='30']
+      SELECT s.stateid AS "StateId", s.statename AS "StateName"
+      FROM state AS s
+      WHERE s.countryid = @__countryId_0
+      ORDER BY s.statename
+info: 13-01-2026 07:41:37.681 RelationalEventId.CommandExecuted[20101] (Microsoft.EntityFrameworkCore.Database.Command) 
+      Executed DbCommand (14ms) [Parameters=[@__party_PartyId_0='7'], CommandType='Text', CommandTimeout='30']
+      SELECT p.partyid, p.accid, p.addr1, p.addr2, p.clientid, p.countryid, p.createdat, p.email, p.gstin, p.isactive, p.mobile, p.pan, p.partyname, p.partytypes, p.pin, p.stateid, p.updatedat
+      FROM gst.party AS p
+      WHERE p.partyid = @__party_PartyId_0
+      LIMIT 1
+fail: 13-01-2026 07:41:44.897 RelationalEventId.CommandError[20102] (Microsoft.EntityFrameworkCore.Database.Command) 
+      Failed executing DbCommand (33ms) [Parameters=[@p4='7', @p0='8668935751', @p1='[object Object]' (Nullable = false) (DbType = Object), @p2='12' (Nullable = true), @p3='2026-01-13T02:11:43.1712193Z' (DbType = DateTime)], CommandType='Text', CommandTimeout='30']
+      UPDATE gst.party SET mobile = @p0, partytypes = @p1, stateid = @p2, updatedat = @p3
+      WHERE partyid = @p4;
+fail: 13-01-2026 07:41:44.977 CoreEventId.SaveChangesFailed[10000] (Microsoft.EntityFrameworkCore.Update) 
+      An exception occurred in the database while saving changes for context type 'HisabPro.DAL.HisabProDbContext'.
+      Microsoft.EntityFrameworkCore.DbUpdateException: An error occurred while saving the entity changes. See the inner exception for details.
+       ---> Npgsql.PostgresException (0x80004005): 22P02: invalid input syntax for type json
+      
+      DETAIL: Detail redacted as it may contain sensitive data. Specify 'Include Error Detail' in the connection string to include this information.
+         at Npgsql.Internal.NpgsqlConnector.ReadMessageLong(Boolean async, DataRowLoadingMode dataRowLoadingMode, Boolean readingNotifications, Boolean isReadingPrependedMessage)
+         at System.Runtime.CompilerServices.PoolingAsyncValueTaskMethodBuilder`1.StateMachineBox`1.System.Threading.Tasks.Sources.IValueTaskSource<TResult>.GetResult(Int16 token)
+         at Npgsql.NpgsqlDataReader.NextResult(Boolean async, Boolean isConsuming, CancellationToken cancellationToken)
+         at Npgsql.NpgsqlDataReader.NextResult(Boolean async, Boolean isConsuming, CancellationToken cancellationToken)
+         at Npgsql.NpgsqlDataReader.NextResult()
+         at Npgsql.NpgsqlCommand.ExecuteReader(Boolean async, CommandBehavior behavior, CancellationToken cancellationToken)
+         at Npgsql.NpgsqlCommand.ExecuteReader(Boolean async, CommandBehavior behavior, CancellationToken cancellationToken)
+         at Npgsql.NpgsqlCommand.ExecuteReader(CommandBehavior behavior)
+         at Npgsql.NpgsqlCommand.ExecuteDbDataReader(CommandBehavior behavior)
+         at Microsoft.EntityFrameworkCore.Storage.RelationalCommand.ExecuteReader(RelationalCommandParameterObject parameterObject)
+         at Microsoft.EntityFrameworkCore.Update.ReaderModificationCommandBatch.Execute(IRelationalConnection connection)
+        Exception data:
+          Severity: ERROR
+          SqlState: 22P02
+          MessageText: invalid input syntax for type json
+          Detail: Detail redacted as it may contain sensitive data. Specify 'Include Error Detail' in the connection string to include this information.
+          Where: JSON data, line 1: [object...
+          File: json.c
+          Line: 1269
+          Routine: report_invalid_token
+         --- End of inner exception stack trace ---
+         at Microsoft.EntityFrameworkCore.Update.ReaderModificationCommandBatch.Execute(IRelationalConnection connection)
+         at Microsoft.EntityFrameworkCore.Update.Internal.BatchExecutor.Execute(IEnumerable`1 commandBatches, IRelationalConnection connection)
+         at Microsoft.EntityFrameworkCore.Storage.RelationalDatabase.SaveChanges(IList`1 entries)
+         at Microsoft.EntityFrameworkCore.ChangeTracking.Internal.StateManager.SaveChanges(IList`1 entriesToSave)
+         at Microsoft.EntityFrameworkCore.ChangeTracking.Internal.StateManager.SaveChanges(StateManager stateManager, Boolean acceptAllChangesOnSuccess)
+         at Microsoft.EntityFrameworkCore.ChangeTracking.Internal.StateManager.<>c.<SaveChanges>b__112_0(DbContext _, ValueTuple`2 t)
+         at Npgsql.EntityFrameworkCore.PostgreSQL.Storage.Internal.NpgsqlExecutionStrategy.Execute[TState,TResult](TState state, Func`3 operation, Func`3 verifySucceeded)
+         at Microsoft.EntityFrameworkCore.ChangeTracking.Internal.StateManager.SaveChanges(Boolean acceptAllChangesOnSuccess)
+         at Microsoft.EntityFrameworkCore.DbContext.SaveChanges(Boolean acceptAllChangesOnSuccess)
+warn: 13-01-2026 07:43:46.157 CoreEventId.SensitiveDataLoggingEnabledWarning[10400] (Microsoft.EntityFrameworkCore.Infrastructure) 
+      Sensitive data logging is enabled. Log entries and exception messages may include sensitive application data; this mode should only be enabled during development.
+info: 13-01-2026 07:43:55.412 RelationalEventId.CommandExecuted[20101] (Microsoft.EntityFrameworkCore.Database.Command) 
+      Executed DbCommand (80ms) [Parameters=[@__party_PartyId_0='7'], CommandType='Text', CommandTimeout='30']
+      SELECT p.partyid, p.accid, p.addr1, p.addr2, p.clientid, p.countryid, p.createdat, p.email, p.gstin, p.isactive, p.mobile, p.pan, p.partyname, p.partytypes, p.pin, p.stateid, p.updatedat
+      FROM gst.party AS p
+      WHERE p.partyid = @__party_PartyId_0
+      LIMIT 1
+fail: 13-01-2026 07:44:03.125 RelationalEventId.CommandError[20102] (Microsoft.EntityFrameworkCore.Database.Command) 
+      Failed executing DbCommand (39ms) [Parameters=[@p4='7', @p0='8668935751', @p1='[object Object]' (Nullable = false) (DbType = Object), @p2='12' (Nullable = true), @p3='2026-01-13T02:14:01.8254887Z' (DbType = DateTime)], CommandType='Text', CommandTimeout='30']
+      UPDATE gst.party SET mobile = @p0, partytypes = @p1, stateid = @p2, updatedat = @p3
+      WHERE partyid = @p4;
+fail: 13-01-2026 07:44:03.236 CoreEventId.SaveChangesFailed[10000] (Microsoft.EntityFrameworkCore.Update) 
+      An exception occurred in the database while saving changes for context type 'HisabPro.DAL.HisabProDbContext'.
+      Microsoft.EntityFrameworkCore.DbUpdateException: An error occurred while saving the entity changes. See the inner exception for details.
+       ---> Npgsql.PostgresException (0x80004005): 22P02: invalid input syntax for type json
+      
+      DETAIL: Detail redacted as it may contain sensitive data. Specify 'Include Error Detail' in the connection string to include this information.
+         at Npgsql.Internal.NpgsqlConnector.ReadMessageLong(Boolean async, DataRowLoadingMode dataRowLoadingMode, Boolean readingNotifications, Boolean isReadingPrependedMessage)
+         at System.Runtime.CompilerServices.PoolingAsyncValueTaskMethodBuilder`1.StateMachineBox`1.System.Threading.Tasks.Sources.IValueTaskSource<TResult>.GetResult(Int16 token)
+         at Npgsql.NpgsqlDataReader.NextResult(Boolean async, Boolean isConsuming, CancellationToken cancellationToken)
+         at Npgsql.NpgsqlDataReader.NextResult(Boolean async, Boolean isConsuming, CancellationToken cancellationToken)
+         at Npgsql.NpgsqlDataReader.NextResult()
+         at Npgsql.NpgsqlCommand.ExecuteReader(Boolean async, CommandBehavior behavior, CancellationToken cancellationToken)
+         at Npgsql.NpgsqlCommand.ExecuteReader(Boolean async, CommandBehavior behavior, CancellationToken cancellationToken)
+         at Npgsql.NpgsqlCommand.ExecuteReader(CommandBehavior behavior)
+         at Npgsql.NpgsqlCommand.ExecuteDbDataReader(CommandBehavior behavior)
+         at Microsoft.EntityFrameworkCore.Storage.RelationalCommand.ExecuteReader(RelationalCommandParameterObject parameterObject)
+         at Microsoft.EntityFrameworkCore.Update.ReaderModificationCommandBatch.Execute(IRelationalConnection connection)
+        Exception data:
+          Severity: ERROR
+          SqlState: 22P02
+          MessageText: invalid input syntax for type json
+          Detail: Detail redacted as it may contain sensitive data. Specify 'Include Error Detail' in the connection string to include this information.
+          Where: JSON data, line 1: [object...
+          File: json.c
+          Line: 1269
+          Routine: report_invalid_token
+         --- End of inner exception stack trace ---
+         at Microsoft.EntityFrameworkCore.Update.ReaderModificationCommandBatch.Execute(IRelationalConnection connection)
+         at Microsoft.EntityFrameworkCore.Update.Internal.BatchExecutor.Execute(IEnumerable`1 commandBatches, IRelationalConnection connection)
+         at Microsoft.EntityFrameworkCore.Storage.RelationalDatabase.SaveChanges(IList`1 entries)
+         at Microsoft.EntityFrameworkCore.ChangeTracking.Internal.StateManager.SaveChanges(IList`1 entriesToSave)
+         at Microsoft.EntityFrameworkCore.ChangeTracking.Internal.StateManager.SaveChanges(StateManager stateManager, Boolean acceptAllChangesOnSuccess)
+         at Microsoft.EntityFrameworkCore.ChangeTracking.Internal.StateManager.<>c.<SaveChanges>b__112_0(DbContext _, ValueTuple`2 t)
+         at Npgsql.EntityFrameworkCore.PostgreSQL.Storage.Internal.NpgsqlExecutionStrategy.Execute[TState,TResult](TState state, Func`3 operation, Func`3 verifySucceeded)
+         at Microsoft.EntityFrameworkCore.ChangeTracking.Internal.StateManager.SaveChanges(Boolean acceptAllChangesOnSuccess)
+         at Microsoft.EntityFrameworkCore.DbContext.SaveChanges(Boolean acceptAllChangesOnSuccess)
+warn: 13-01-2026 07:45:46.155 CoreEventId.SensitiveDataLoggingEnabledWarning[10400] (Microsoft.EntityFrameworkCore.Infrastructure) 
+      Sensitive data logging is enabled. Log entries and exception messages may include sensitive application data; this mode should only be enabled during development.
+info: 13-01-2026 07:45:51.116 RelationalEventId.CommandExecuted[20101] (Microsoft.EntityFrameworkCore.Database.Command) 
+      Executed DbCommand (55ms) [Parameters=[@__party_PartyId_0='7'], CommandType='Text', CommandTimeout='30']
+      SELECT p.partyid, p.accid, p.addr1, p.addr2, p.clientid, p.countryid, p.createdat, p.email, p.gstin, p.isactive, p.mobile, p.pan, p.partyname, p.partytypes, p.pin, p.stateid, p.updatedat
+      FROM gst.party AS p
+      WHERE p.partyid = @__party_PartyId_0
+      LIMIT 1
+info: 13-01-2026 07:45:56.872 RelationalEventId.CommandExecuted[20101] (Microsoft.EntityFrameworkCore.Database.Command) 
+      Executed DbCommand (32ms) [Parameters=[@p4='7', @p0='8668935751', @p1='"[object Object]"' (Nullable = false) (DbType = Object), @p2='12' (Nullable = true), @p3='2026-01-13T02:15:55.5249055Z' (DbType = DateTime)], CommandType='Text', CommandTimeout='30']
+      UPDATE gst.party SET mobile = @p0, partytypes = @p1, stateid = @p2, updatedat = @p3
+      WHERE partyid = @p4;
+info: 13-01-2026 07:45:59.138 RelationalEventId.CommandExecuted[20101] (Microsoft.EntityFrameworkCore.Database.Command) 
+      Executed DbCommand (21ms) [Parameters=[@__existingParty_AccId_0='11'], CommandType='Text', CommandTimeout='30']
+      SELECT a.accid, a.accname, a.acctypeid, a.clientid, a.isactive, a.opening_balance_trxid
+      FROM acc.account AS a
+      WHERE a.accid = @__existingParty_AccId_0
+      LIMIT 1
+info: 13-01-2026 07:46:00.378 RelationalEventId.CommandExecuted[20101] (Microsoft.EntityFrameworkCore.Database.Command) 
+      Executed DbCommand (19ms) [Parameters=[@__existingParty_AccId_0='11', @__account_OpeningBalanceTrxId_1='771c0c40-e93d-4732-a060-4ff044254e9f' (Nullable = true)], CommandType='Text', CommandTimeout='30']
+      SELECT l.ledgerid, l.accid, l.credit, l.debit, l.isactive, l.narration, l.trx_date, l.trxid, l.yearid
+      FROM acc.ledger AS l
+      WHERE l.accid = @__existingParty_AccId_0 AND l.trxid = @__account_OpeningBalanceTrxId_1
+      LIMIT 1
+fail: 13-01-2026 07:46:02.118 RelationalEventId.CommandError[20102] (Microsoft.EntityFrameworkCore.Database.Command) 
+      Failed executing DbCommand (5ms) [Parameters=[@p8='4', @p0='11', @p1='0', @p2='4000', @p3='True', @p4='Opening Balance' (Nullable = false), @p5='2026-01-12T00:00:00.0000000' (DbType = DateTime), @p6='771c0c40-e93d-4732-a060-4ff044254e9f', @p7='1'], CommandType='Text', CommandTimeout='30']
+      UPDATE acc.ledger SET accid = @p0, credit = @p1, debit = @p2, isactive = @p3, narration = @p4, trx_date = @p5, trxid = @p6, yearid = @p7
+      WHERE ledgerid = @p8;
+fail: 13-01-2026 07:46:02.209 CoreEventId.SaveChangesFailed[10000] (Microsoft.EntityFrameworkCore.Update) 
+      An exception occurred in the database while saving changes for context type 'HisabPro.DAL.HisabProDbContext'.
+      Microsoft.EntityFrameworkCore.DbUpdateException: An error occurred while saving the entity changes. See the inner exception for details.
+       ---> System.ArgumentException: Cannot write DateTime with Kind=Unspecified to PostgreSQL type 'timestamp with time zone', only UTC is supported. Note that it's not possible to mix DateTimes with different Kinds in an array, range, or multirange. (Parameter 'value')
+         at Npgsql.Internal.Converters.DateTimeConverterResolver`1.Get(DateTime value, Nullable`1 expectedPgTypeId, Boolean validateOnly)
+         at Npgsql.Internal.Converters.DateTimeConverterResolver.<>c.<CreateResolver>b__0_0(DateTimeConverterResolver`1 resolver, DateTime value, Nullable`1 expectedPgTypeId)
+         at Npgsql.Internal.Converters.DateTimeConverterResolver`1.Get(T value, Nullable`1 expectedPgTypeId)
+         at Npgsql.Internal.PgConverterResolver`1.GetAsObjectInternal(PgTypeInfo typeInfo, Object value, Nullable`1 expectedPgTypeId)
+         at Npgsql.Internal.PgResolverTypeInfo.GetResolutionAsObject(Object value, Nullable`1 expectedPgTypeId)
+         at Npgsql.Internal.PgTypeInfo.GetObjectResolution(Object value)
+         at Npgsql.NpgsqlParameter.ResolveConverter(PgTypeInfo typeInfo)
+         at Npgsql.NpgsqlParameter.ResolveTypeInfo(PgSerializerOptions options)
+         at Npgsql.NpgsqlParameterCollection.ProcessParameters(PgSerializerOptions options, Boolean validateValues, CommandType commandType)
+         at Npgsql.NpgsqlCommand.ExecuteReader(Boolean async, CommandBehavior behavior, CancellationToken cancellationToken)
+         at Npgsql.NpgsqlCommand.ExecuteReader(Boolean async, CommandBehavior behavior, CancellationToken cancellationToken)
+         at Npgsql.NpgsqlCommand.ExecuteDbDataReaderAsync(CommandBehavior behavior, CancellationToken cancellationToken)
+         at Microsoft.EntityFrameworkCore.Storage.RelationalCommand.ExecuteReaderAsync(RelationalCommandParameterObject parameterObject, CancellationToken cancellationToken)
+         at Microsoft.EntityFrameworkCore.Storage.RelationalCommand.ExecuteReaderAsync(RelationalCommandParameterObject parameterObject, CancellationToken cancellationToken)
+         at Microsoft.EntityFrameworkCore.Update.ReaderModificationCommandBatch.ExecuteAsync(IRelationalConnection connection, CancellationToken cancellationToken)
+         --- End of inner exception stack trace ---
+         at Microsoft.EntityFrameworkCore.Update.ReaderModificationCommandBatch.ExecuteAsync(IRelationalConnection connection, CancellationToken cancellationToken)
+         at Microsoft.EntityFrameworkCore.Update.Internal.BatchExecutor.ExecuteAsync(IEnumerable`1 commandBatches, IRelationalConnection connection, CancellationToken cancellationToken)
+         at Microsoft.EntityFrameworkCore.Update.Internal.BatchExecutor.ExecuteAsync(IEnumerable`1 commandBatches, IRelationalConnection connection, CancellationToken cancellationToken)
+         at Microsoft.EntityFrameworkCore.Update.Internal.BatchExecutor.ExecuteAsync(IEnumerable`1 commandBatches, IRelationalConnection connection, CancellationToken cancellationToken)
+         at Microsoft.EntityFrameworkCore.ChangeTracking.Internal.StateManager.SaveChangesAsync(IList`1 entriesToSave, CancellationToken cancellationToken)
+         at Microsoft.EntityFrameworkCore.ChangeTracking.Internal.StateManager.SaveChangesAsync(StateManager stateManager, Boolean acceptAllChangesOnSuccess, CancellationToken cancellationToken)
+         at Npgsql.EntityFrameworkCore.PostgreSQL.Storage.Internal.NpgsqlExecutionStrategy.ExecuteAsync[TState,TResult](TState state, Func`4 operation, Func`4 verifySucceeded, CancellationToken cancellationToken)
+         at Microsoft.EntityFrameworkCore.DbContext.SaveChangesAsync(Boolean acceptAllChangesOnSuccess, CancellationToken cancellationToken)
+warn: 13-01-2026 07:47:03.620 CoreEventId.SensitiveDataLoggingEnabledWarning[10400] (Microsoft.EntityFrameworkCore.Infrastructure) 
+      Sensitive data logging is enabled. Log entries and exception messages may include sensitive application data; this mode should only be enabled during development.
+info: 13-01-2026 07:47:06.534 RelationalEventId.CommandExecuted[20101] (Microsoft.EntityFrameworkCore.Database.Command) 
+      Executed DbCommand (94ms) [Parameters=[@__party_PartyId_0='7'], CommandType='Text', CommandTimeout='30']
+      SELECT p.partyid, p.accid, p.addr1, p.addr2, p.clientid, p.countryid, p.createdat, p.email, p.gstin, p.isactive, p.mobile, p.pan, p.partyname, p.partytypes, p.pin, p.stateid, p.updatedat
+      FROM gst.party AS p
+      WHERE p.partyid = @__party_PartyId_0
+      LIMIT 1
+info: 13-01-2026 07:47:10.937 RelationalEventId.CommandExecuted[20101] (Microsoft.EntityFrameworkCore.Database.Command) 
+      Executed DbCommand (19ms) [Parameters=[@p4='7', @p0='789456321', @p1='"[object Object]"' (Nullable = false) (DbType = Object), @p2='12' (Nullable = true), @p3='2026-01-13T02:17:09.9120791Z' (DbType = DateTime)], CommandType='Text', CommandTimeout='30']
+      UPDATE gst.party SET mobile = @p0, partytypes = @p1, stateid = @p2, updatedat = @p3
+      WHERE partyid = @p4;
+info: 13-01-2026 07:47:11.665 RelationalEventId.CommandExecuted[20101] (Microsoft.EntityFrameworkCore.Database.Command) 
+      Executed DbCommand (16ms) [Parameters=[@__existingParty_AccId_0='11'], CommandType='Text', CommandTimeout='30']
+      SELECT a.accid, a.accname, a.acctypeid, a.clientid, a.isactive, a.opening_balance_trxid
+      FROM acc.account AS a
+      WHERE a.accid = @__existingParty_AccId_0
+      LIMIT 1
+info: 13-01-2026 07:47:13.131 RelationalEventId.CommandExecuted[20101] (Microsoft.EntityFrameworkCore.Database.Command) 
+      Executed DbCommand (16ms) [Parameters=[@__existingParty_AccId_0='11', @__account_OpeningBalanceTrxId_1='771c0c40-e93d-4732-a060-4ff044254e9f' (Nullable = true)], CommandType='Text', CommandTimeout='30']
+      SELECT l.ledgerid, l.accid, l.credit, l.debit, l.isactive, l.narration, l.trx_date, l.trxid, l.yearid
+      FROM acc.ledger AS l
+      WHERE l.accid = @__existingParty_AccId_0 AND l.trxid = @__account_OpeningBalanceTrxId_1
+      LIMIT 1
+info: 13-01-2026 07:47:23.256 RelationalEventId.CommandExecuted[20101] (Microsoft.EntityFrameworkCore.Database.Command) 
+      Executed DbCommand (17ms) [Parameters=[@__clientId_0='1'], CommandType='Text', CommandTimeout='30']
+      SELECT p.partyid AS "PartyId", p.clientid AS "ClientId", p.partyname AS "PartyName", p.gstin AS "Gstin", p.pan AS "Pan", p.addr1 AS "Addr1", p.addr2 AS "Addr2", p.countryid AS "CountryId", p.stateid AS "StateId", p.pin AS "Pin", p.email AS "Email", p.mobile AS "Mobile", p.partytypes AS "PartyTypes", c.countryname AS "CountryName", s.statename AS "StateName", COALESCE((
+          SELECT CASE
+              WHEN l.debit > 0.0 THEN l.debit
+              ELSE l.credit
+          END
+          FROM acc.ledger AS l
+          INNER JOIN acc.account AS a0 ON l.accid = a0.accid
+          WHERE a.accid = l.accid AND a0.opening_balance_trxid = l.trxid
+          LIMIT 1), 0.0) AS "OpeningBalance", COALESCE((
+          SELECT CASE
+              WHEN l0.debit > 0.0 THEN 1
+              ELSE 2
+          END
+          FROM acc.ledger AS l0
+          INNER JOIN acc.account AS a1 ON l0.accid = a1.accid
+          WHERE a.accid = l0.accid AND a1.opening_balance_trxid = l0.trxid
+          LIMIT 1), 0) AS "OpeningBalanceType"
+      FROM gst.party AS p
+      LEFT JOIN country AS c ON p.countryid = c.countryid
+      LEFT JOIN state AS s ON p.stateid = s.stateid
+      INNER JOIN acc.account AS a ON p.accid = a.accid
+      WHERE p.clientid = @__clientId_0 AND p.isactive
+      ORDER BY p.partyid
+warn: 13-01-2026 09:46:56.522 CoreEventId.SensitiveDataLoggingEnabledWarning[10400] (Microsoft.EntityFrameworkCore.Infrastructure) 
+      Sensitive data logging is enabled. Log entries and exception messages may include sensitive application data; this mode should only be enabled during development.
+info: 13-01-2026 09:46:57.785 RelationalEventId.CommandExecuted[20101] (Microsoft.EntityFrameworkCore.Database.Command) 
+      Executed DbCommand (153ms) [Parameters=[@__clientId_0='1'], CommandType='Text', CommandTimeout='30']
+      SELECT p.partyid AS "PartyId", p.clientid AS "ClientId", p.partyname AS "PartyName", p.gstin AS "Gstin", p.pan AS "Pan", p.addr1 AS "Addr1", p.addr2 AS "Addr2", p.countryid AS "CountryId", p.stateid AS "StateId", p.pin AS "Pin", p.email AS "Email", p.mobile AS "Mobile", p.partytypes AS "PartyTypes", c.countryname AS "CountryName", s.statename AS "StateName", COALESCE((
+          SELECT CASE
+              WHEN l.debit > 0.0 THEN l.debit
+              ELSE l.credit
+          END
+          FROM acc.ledger AS l
+          INNER JOIN acc.account AS a0 ON l.accid = a0.accid
+          WHERE a.accid = l.accid AND a0.opening_balance_trxid = l.trxid
+          LIMIT 1), 0.0) AS "OpeningBalance", COALESCE((
+          SELECT CASE
+              WHEN l0.debit > 0.0 THEN 1
+              ELSE 2
+          END
+          FROM acc.ledger AS l0
+          INNER JOIN acc.account AS a1 ON l0.accid = a1.accid
+          WHERE a.accid = l0.accid AND a1.opening_balance_trxid = l0.trxid
+          LIMIT 1), 0) AS "OpeningBalanceType"
+      FROM gst.party AS p
+      LEFT JOIN country AS c ON p.countryid = c.countryid
+      LEFT JOIN state AS s ON p.stateid = s.stateid
+      INNER JOIN acc.account AS a ON p.accid = a.accid
+      WHERE p.clientid = @__clientId_0 AND p.isactive
+      ORDER BY p.partyid

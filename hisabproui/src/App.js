@@ -1,30 +1,21 @@
 import React from 'react';
 import { BrowserRouter as Router, Routes, Route, Navigate } from 'react-router-dom';
 import { ThemeProvider, createTheme, CssBaseline } from '@mui/material';
-import { Login, Signup } from './components';
+import { Login, Signup, Dashboard, Parties, Module, Layout, Section } from './components';
+import MenuPage from './components/Administrator/Master/MenuPage';
 import './App.css';
 
 // Create Material UI theme
 const theme = createTheme({
   palette: {
     primary: {
-      main: '#1976d2',
+      main: '#667eea',
     },
     secondary: {
-      main: '#dc004e',
+      main: '#764ba2',
     },
   },
 });
-
-// Dashboard placeholder component
-const Dashboard = () => {
-  return (
-    <div style={{ padding: '20px' }}>
-      <h1>Dashboard</h1>
-      <p>Welcome to HisabPro Dashboard</p>
-    </div>
-  );
-};
 
 function App() {
   return (
@@ -35,7 +26,15 @@ function App() {
           <Route path="/" element={<Navigate to="/login" replace />} />
           <Route path="/login" element={<Login />} />
           <Route path="/signup" element={<Signup />} />
-          <Route path="/dashboard" element={<Dashboard />} />
+
+          <Route element={<Layout />}>
+           <Route path="/dashboard" element={<Dashboard />} />
+          <Route path="/administrator/modules" element={<Module />} />
+          <Route path="/administrator/Section" element={<Section />} />
+          <Route path="/administrator/Menu" element={<MenuPage />} />
+          <Route path="/gst-invoice/Parties" element={<Parties />} />
+         
+          </Route>
         </Routes>
       </Router>
     </ThemeProvider>
